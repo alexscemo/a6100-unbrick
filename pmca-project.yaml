@@ -1,0 +1,7 @@
+format: 1
+name: ILCE-6100 recovery
+summary: How one boot-looping ILCE-6100 was recovered over BootROM and fastboot, with tools and a write-up
+category: guide
+cameras: ILCE-6100
+platforms: windows, linux
+author: alexscemo
