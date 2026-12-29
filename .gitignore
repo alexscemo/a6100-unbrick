@@ -1,0 +1,18 @@
+# Never commit camera dumps, Sony binaries or per-body backups
+*.img
+*.so
+*.so.*
+*.dat
+*.bin
+!tools/fwdump/vendor/zv-e10-toolkit/fastboot/prebuilt/*.bin
+restore/
+dumps/
+local-only/
+tools/config.sh
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+tools/fwdump/vendor/**/logs/
